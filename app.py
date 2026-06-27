@@ -6,18 +6,18 @@ import copy
 # ------------------------------------------------------------
 # Aquí pongo los 48 clasificados reales. Si falta algún equipo, cámbialo por otro.
 EQUIPOS_POR_GRUPO = {
-    "A": ["Argentina", "Perú", "Chile", "Canadá"],
-    "B": ["Brasil", "Colombia", "Paraguay", "Costa Rica"],
-    "C": ["Uruguay", "Ecuador", "Venezuela", "Panamá"],
-    "D": ["Francia", "Países Bajos", "Croacia", "Ucrania"],
-    "E": ["España", "Portugal", "Dinamarca", "Suiza"],
-    "F": ["Inglaterra", "Bélgica", "Suecia", "Gales"],
-    "G": ["Italia", "Alemania", "Noruega", "República Checa"],
-    "H": ["Marruecos", "Senegal", "Nigeria", "Camerún"],
-    "I": ["Japón", "Corea del Sur", "Australia", "Irak"],
-    "J": ["Irán", "Arabia Saudita", "Qatar", "Emiratos Árabes"],
-    "K": ["México", "Estados Unidos", "Jamaica", "Honduras"],
-    "L": ["Nueva Zelanda", "Tahití", "Sudáfrica", "Egipto"]
+    "A": ["MÉXICO", " SUDÁFRICA", "COREA del SUR", " REP. CHECA"],
+    "B": ["CANADÁ", " BOSNIA Y HERZEG.", "CATAR", " SUIZA"],
+    "C": ["BRASIL", " MARRUECOS", "HAITÍ", " ESCOCIA"],
+    "D": ["ESTADOS UNIDOS", " PARAGUAY", "AUSTRALIA", " TURQUÍA"],
+    "E": ["ALEMANIA", " CURAZAO", "COSTA de MARFIL", " ECUADOR"],
+    "F": ["PAÍSES BAJOS", " JAPÓN", "SUECIA", " TÚNEZ"],
+    "G": ["BÉLGICA", " EGIPTO", "IRÁN", " NUEVA ZELANDA"],
+    "H": ["ESPAÑA", " CABO VERDE", "ARABIA SAUDITA", " URUGUAY"],
+    "I": ["FRANCIA", " SENEGAL", "IRAK", " NORUEGA"],
+    "J": ["ARGENTINA", " ARGELIA", "AUSTRIA", " JORDANIA"],
+    "K": ["PORTUGAL", " REP. del CONGO", "UZBEKISTÁN", "COLOMBIA"],
+    "L": ["INGLATERRA", " CROACIA", "GHANA", "PANAMÁ"]
 }
 
 # Estado inicial de los equipos (para no modificar el original)
@@ -26,6 +26,7 @@ def crear_equipos_iniciales():
     for grupo, nombres in EQUIPOS_POR_GRUPO.items():
         for nombre in nombres:
             equipos[nombre] = {
+                "nombre": nombre,
                 "grupo": grupo,
                 "puntos": 0,
                 "pj": 0,
